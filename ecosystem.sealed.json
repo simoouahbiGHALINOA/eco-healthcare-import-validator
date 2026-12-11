@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-import-validator",
+  "iv": "gNxp2xdQ8ByIiNyj",
+  "authTag": "vJWAbZI_c5ed22yL0uZuLw",
+  "ciphertext": "ZKDirwwVxZgpUqVHagWXnLF2AQoyxqbC53ygthzBSm3lvyuQFxLf7J31nMy7Syz39v86owlibwBq7JnE9HCW-ZhE-XsR8wCTI1oEm_ZyypbUGsrErFMkahhJEw38xePEiGmSkaoEV9-uC0ltibFVwqxhnLr60Qj6mARt2AMychYUcRIhCSd91kkVLLJ7A0b-RZcZPlms4Qsx71xXSJtC_d4sMEyRFLRqtMkM8AUeG8WKq3qucAVJ8jy93luc98IyLU6IldeKfp-fiaGHyGd2jdkiM-0Wzzl6PSroVVHFVjkRcZyrkd64PWbX6Yo8Fc1djdZ3qZUAuSzSYI9vq5lXT9hKAp-Ij8ptbQakYWJ-ms8DNqwYJQYuBUKCIM25Siys3lOCgG90SXyXVyqxlWrE4roT2aFoHyO5kpIFD7qOJvIG4sDchhD05RGQxrihtk46fJFSH84BymaS-G6w5Pjb90GXHV7yDyLIOU6HM4s3Xq8rwQ7UGepJqL_hfqXEMo9b26NFGP6Sv-aDrHddUKUz1bRuVO_5Mw4SPL_jiLHUYU8bpnCySA-GADj40xVGoHQvNB-wSnTVsPy4GXp59dON9eShvFBT547RZJCOVUm11GDnoIFXjysGS6PrMhp7_6WSfIsoJwVpYX7uw4ey-X9i7C94uvq5WgALC5Yrf9FKbfkz2N0KGHvcnFJaMvn62YdLxKFcAaXwETc3HAKp4m2FPvREkW3UzhtscdLnLa1d_6pHqWUhMQbEYgJV4OpQiSQiCcmTXZKZbmWOzeVp9-h_fAL5gQ",
+  "encryptedAt": "2026-12-11T08:07:26.906Z"
+}
